@@ -26,17 +26,10 @@ h1{grid-column:1/-1;margin-bottom:8px;color:var(--ink-2);font:700 clamp(28px,3.6
 .ink{background:var(--ink);color:var(--cream)}
 .ink svg{background:var(--gold);color:var(--ink-2)}
 .ink small{color:#b9b3a9}
-.cream{background:var(--cream);color:var(--ink-2)}
-.cream svg{background:var(--ink-2);color:var(--gold)}
-.cream small{color:#5f5a52}
-.white{background:#fff;color:var(--ink-2);box-shadow:inset 0 0 0 1px rgba(21,16,12,.16),0 8px 16px rgba(21,16,12,.1)}
-.white:hover{box-shadow:inset 0 0 0 1px rgba(21,16,12,.16),0 10px 16px rgba(21,16,12,.14)}
-.white svg{background:var(--ink-2);color:var(--gold)}
-.white small{color:#5f5a52}
 .item{position:relative;display:grid}
 .item .btn{padding-right:58px}
-.info-btn{position:absolute;top:50%;right:16px;width:30px;height:30px;margin-top:-15px;padding:0;border:1px solid rgba(21,16,12,.35);border-radius:50%;background:transparent;color:var(--ink-2);font:700 15px/1 Georgia,"Times New Roman",serif;font-style:italic;cursor:pointer;transition:background .2s,color .2s,border-color .2s}
-.info-btn:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+.info-btn{position:absolute;top:50%;right:16px;width:30px;height:30px;margin-top:-15px;padding:0;border:1px solid rgba(244,239,231,.45);border-radius:50%;background:transparent;color:var(--cream);font:700 15px/1 Georgia,"Times New Roman",serif;font-style:italic;cursor:pointer;transition:background .2s,color .2s,border-color .2s}
+.info-btn:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
 .info-btn[aria-expanded="true"]{background:var(--gold);border-color:var(--gold);color:var(--ink-2)}
 .tip{position:fixed;top:8px;right:72px;z-index:5;width:min(320px,calc(100vw - 88px));border-radius:18px;background:#fff;border:1px solid rgba(21,16,12,.08);box-shadow:0 2px 6px rgba(21,16,12,.08),0 16px 40px rgba(21,16,12,.2);color:var(--ink-2);font:500 13px/1.45 Inter,system-ui,sans-serif;opacity:0;visibility:hidden;pointer-events:none;transform:translateX(8px) scale(.97);transform-origin:100% 46px;transition:opacity .22s cubic-bezier(.22,.61,.36,1),transform .22s cubic-bezier(.22,.61,.36,1),visibility .22s}
 .tip:before{content:"";position:absolute;top:40px;right:-6px;width:12px;height:12px;background:#fff;border-top:1px solid rgba(21,16,12,.08);border-right:1px solid rgba(21,16,12,.08);transform:rotate(45deg);border-top-right-radius:3px}
@@ -50,7 +43,7 @@ h1{grid-column:1/-1;margin-bottom:8px;color:var(--ink-2);font:700 clamp(28px,3.6
 .tip li:before{content:"";position:absolute;left:0;top:.52em;width:7px;height:7px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 1px #e6be00}
 .info-btn.on{background:var(--gold);border-color:var(--gold);color:var(--ink-2)}
 @media (max-width:560px){
-  .links{grid-template-columns:minmax(0,1fr);padding:8px 16px 28px}
+  .links{grid-template-columns:minmax(0,1fr)}
   .btn{min-height:76px}
   .tip{right:8px;width:calc(100vw - 16px);transform:translateY(8px) scale(.97);transform-origin:50% 100%}
   .tip:before,.tip:after{display:none}
@@ -61,28 +54,20 @@ h1{grid-column:1/-1;margin-bottom:8px;color:var(--ink-2);font:700 clamp(28px,3.6
 <body>
 <section class="links">
   <h1><span class="uk">Матеріали воркшопу</span><span class="ru">Материалы воркшопа</span></h1>
-  <a class="btn gold" href="https://aioperator-edu.github.io/ai-operator-2.0/ekosistema-gajd.html" target="_blank" rel="noopener">
+  <a class="btn gold" href="https://aioperator-edu.github.io/ai-operator-2.0/predobuchenie/notebook/notebook-gajd.html" target="_blank" rel="noopener">
     <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h11a3 3 0 013 3v13H8a3 3 0 01-3-3z"/><path d="M5 17a3 3 0 013-3h11"/><path d="M9 8h6"/></svg>
     <span><b><span class="uk">Гайд із воркшопу</span><span class="ru">Гайд по воркшопу</span></b><small><span class="uk">Покроковий конспект усього воркшопу</span><span class="ru">Пошаговый конспект всего воркшопа</span></small></span>
   </a>
-  <a class="btn ink" href="https://aioperator-edu.github.io/ai-operator-2.0/golosovoi-vvod.html" target="_blank" rel="noopener">
-    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a3 3 0 00-3 3v6a3 3 0 006 0V6a3 3 0 00-3-3z"/><path d="M5 11a7 7 0 0014 0"/><path d="M12 18v3"/></svg>
-    <span><b><span class="uk">Як налаштувати голосове введення</span><span class="ru">Как настроить голосовой ввод</span></b><small><span class="uk">Інструкції та огляд інструментів</span><span class="ru">Инструкции и обзор инструментов</span></small></span>
-  </a>
-  <a class="btn cream" href="https://aioperator-edu.github.io/ai-operator-2.0/konspekt-ai-stek.html" target="_blank" rel="noopener">
-    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4l9 5-9 5-9-5z"/><path d="M3 14l9 5 9-5"/></svg>
-    <span><b>AI-Start Pack</b><small><span class="uk">Які нейромережі реально потрібні для старту (без хаосу та зайвого)</span><span class="ru">Какие нейросети реально нужны для старта (без хаоса и лишнего)</span></small></span>
-  </a>
   <div class="item">
-  <a class="btn white" href="https://aioperator-edu.github.io/ai-operator-2.0/ekosistema-transkript.html" target="_blank" rel="noopener">
-    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4"/><path d="M9 12h6"/><path d="M9 16h6"/></svg>
-    <span><b><span class="uk">Транскрибація</span><span class="ru">Транскрибация</span></b><small><span class="uk">Текст відео</span><span class="ru">Текст видео</span></small></span>
-  </a>
+    <a class="btn ink" href="https://aioperator-edu.github.io/ai-operator-2.0/predobuchenie/notebook/notebook-transkript.html" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4"/><path d="M9 12h6"/><path d="M9 16h6"/></svg>
+      <span><b><span class="uk">Транскрибація</span><span class="ru">Транскрибация</span></b><small><span class="uk">Текст відео</span><span class="ru">Текст видео</span></small></span>
+    </a>
     <div class="info">
       <button type="button" class="info-btn" id="infoBtn" aria-expanded="false" aria-controls="infoTip" aria-label="Зачем нужна транскрибация / Навіщо потрібна транскрибація">i</button>
       <div class="tip" id="infoTip" role="tooltip"><div class="tip-in">
         <b class="tip-t"><span class="uk">Навіщо потрібна транскрибація</span><span class="ru">Зачем нужна транскрибация</span></b>
-        <p><span class="uk">Завантажте її в Gemini Notebook (колишній NotebookLM), і вона стане базою знань за уроком. </span><span class="ru">Загрузите ее в Gemini Notebook (бывший NotebookLM), и она станет базой знаний по уроку. </span><em><span class="uk">Докладніше про цей інструмент говоримо в наступних розділах.</span><span class="ru">Подробнее об этом инструменте говорим в следующих разделах.</span></em></p>
+        <p><span class="uk">Завантажте її в Gemini Notebook, і вона стане базою знань за уроком.</span><span class="ru">Загрузите ее в Gemini Notebook, и она станет базой знаний по уроку.</span></p>
         <ul>
           <li><span class="uk">Ставте запитання за змістом уроку</span><span class="ru">Задавайте вопросы по содержанию урока</span></li>
           <li><span class="uk">Швидко знаходьте потрібний фрагмент</span><span class="ru">Быстро находите нужный фрагмент</span></li>
@@ -93,7 +78,7 @@ h1{grid-column:1/-1;margin-bottom:8px;color:var(--ink-2);font:700 clamp(28px,3.6
   </div>
 </section>
 <script>
-if(new URLSearchParams(location.search).get('lang')==='uk'){document.documentElement.lang='uk';document.title='Матеріали уроку';}
+if(new URLSearchParams(location.search).get('lang')==='uk')document.documentElement.lang='uk';
 (function(){
   var btn=document.getElementById('infoBtn'),tip=document.getElementById('infoTip'),info=btn.parentNode,links=document.querySelector('.links'),pinned=false;
   function set(on){
