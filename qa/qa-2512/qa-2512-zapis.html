@@ -23,7 +23,8 @@ html[lang="uk"] .ru,html[lang="ru"] .uk{display:none!important}
 .nb{white-space:nowrap}
 
 .task{padding:8px 16px 28px}
-.hdr{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.hdr{display:flex;align-items:center;justify-content:flex-end;gap:12px}
+.hdr+.card{margin-top:12px}
 .switch{flex:none;display:flex;gap:2px;padding:3px;border-radius:999px;background:rgba(255,255,255,.72);border:1px solid rgba(21,16,12,.09);box-shadow:0 1px 0 rgba(255,255,255,.8) inset,0 10px 30px rgba(21,16,12,.06)}
 .switch button{min-width:40px;min-height:30px;padding:0 10px;border:0;border-radius:999px;background:none;color:rgba(21,16,12,.68);font:600 12px/1 var(--sans);cursor:pointer}
 .switch button[aria-pressed="true"]{background:var(--ink);color:var(--cream)}
@@ -134,13 +135,11 @@ h1{margin-top:12px;font:700 clamp(28px,3.6vw,44px)/1.05 var(--display);letter-sp
 <body>
 <main class="task">
   <div class="hdr">
-    <p class="mk"><span class="uk">Q&amp;A</span><span class="ru">Q&amp;A</span></p>
     <div class="switch" role="group" aria-label="Мова / Язык">
       <button type="button" data-set="uk" aria-pressed="false">UA</button>
       <button type="button" data-set="ru" aria-pressed="true">RU</button>
     </div>
   </div>
-  <h1><span class="uk">Перша зустріч потоку</span><span class="ru">Первая встреча потока</span></h1>
   <section class="card">
     <div class="top">
       <div class="when">
