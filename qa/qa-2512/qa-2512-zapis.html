@@ -1,10 +1,10 @@
 <!DOCTYPE html>
 <html lang="ru">
-<!-- Запись первого эфира с Владом 25.12, курс 53559 -->
+<!-- Запись первой встречи потока 25.12, курс 53559 -->
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Первый эфир с Владом</title>
+<title>Первая встреча потока</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700&family=Inter+Tight:wght@700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
@@ -140,7 +140,7 @@ h1{margin-top:12px;font:700 clamp(28px,3.6vw,44px)/1.05 var(--display);letter-sp
       <button type="button" data-set="ru" aria-pressed="true">RU</button>
     </div>
   </div>
-  <h1><span class="uk">Перший ефір з Владом</span><span class="ru">Первый эфир с Владом</span></h1>
+  <h1><span class="uk">Перша зустріч потоку</span><span class="ru">Первая встреча потока</span></h1>
   <section class="card">
     <div class="top">
       <div class="when">
@@ -161,7 +161,7 @@ h1{margin-top:12px;font:700 clamp(28px,3.6vw,44px)/1.05 var(--display);letter-sp
 <script>
 (function(){
   var root=document.documentElement,buttons=document.querySelectorAll('[data-set]');
-  var titles={uk:'Перший ефір з Владом',ru:'Первый эфир с Владом'};
+  var titles={uk:'Перша зустріч потоку',ru:'Первая встреча потока'};
   function setLang(l){root.lang=l;document.title=titles[l];buttons.forEach(function(b){b.setAttribute('aria-pressed',String(b.dataset.set===l));});}
   buttons.forEach(function(b){b.addEventListener('click',function(){setLang(b.dataset.set);});});
   var q=new URLSearchParams(location.search);
