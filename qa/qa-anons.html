@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="ru">
-<!-- Анонс Q&A для курса 53559, дата из ссылки: ?d=9.01 -->
+<!-- Анонс Q&A для курса 53559, дата из ссылки: ?d=7.01; субботняя дата из старых кодов показывается четвергом той же недели -->
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -139,8 +139,8 @@ h1{margin-top:12px;font:700 clamp(28px,3.6vw,44px)/1.05 var(--display);letter-sp
   <section class="card">
     <div class="top">
       <div class="when">
-        <span class="d qd">9.01</span>
-        <span><span class="t"><span class="uk">сб, 11:00 за Києвом</span><span class="ru">сб, 11:00 по Киеву</span></span><small><span class="uk">*тривалість – до 2 годин</span><span class="ru">*длительность – до 2 часов</span></small></span>
+        <span class="d qd">7.01</span>
+        <span><span class="t"><span class="uk">чт, 11:00 за Києвом</span><span class="ru">чт, 11:00 по Киеву</span></span><small><span class="uk">*тривалість – до 2 годин</span><span class="ru">*длительность – до 2 часов</span></small></span>
       </div>
     </div>
     <p class="intro mt"><span class="uk">Це жива сесія для тих, хто хоче отримати ще більше практики, заглибитися в можливості AI-інструментів, поставити запитання й отримати практичні рекомендації щодо своїх кейсів.</span><span class="ru">Это живая сессия для тех, кто хочет получить еще больше практики, глубже разобраться в возможностях AI-инструментов, задать вопросы и получить практические рекомендации по своим кейсам.</span></p>
@@ -165,7 +165,7 @@ h1{margin-top:12px;font:700 clamp(28px,3.6vw,44px)/1.05 var(--display);letter-sp
     </div>
     <div class="bye">
       <i><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="2.2"/><path d="M8.5 8.5a5 5 0 0 0 0 7"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M5.6 5.6a9 9 0 0 0 0 12.8"/><path d="M18.4 5.6a9 9 0 0 1 0 12.8"/></svg></i>
-      <span><span class="when-s"><span class="qd">9.01</span> · СБ · 11:00</span><b><span class="uk">До зустрічі <em>онлайн</em></span><span class="ru">До встречи <em>онлайн</em></span></b><small><span class="uk">Буде дуже живо й корисно</span><span class="ru">Будет очень живо и полезно</span></small></span>
+      <span><span class="when-s"><span class="qd">7.01</span> · ЧТ · 11:00</span><b><span class="uk">До зустрічі <em>онлайн</em></span><span class="ru">До встречи <em>онлайн</em></span></b><small><span class="uk">Буде дуже живо й корисно</span><span class="ru">Будет очень живо и полезно</span></small></span>
     </div>
     </div>
   </section>
@@ -177,7 +177,7 @@ h1{margin-top:12px;font:700 clamp(28px,3.6vw,44px)/1.05 var(--display);letter-sp
   function setLang(l){root.lang=l;document.title=titles[l];buttons.forEach(function(b){b.setAttribute('aria-pressed',String(b.dataset.set===l));});}
   buttons.forEach(function(b){b.addEventListener('click',function(){setLang(b.dataset.set);});});
   var q=new URLSearchParams(location.search),d=(q.get('d')||'').trim();
-  if(/^\d{1,2}\.\d{2}$/.test(d))document.querySelectorAll('.qd').forEach(function(e){e.textContent=d;});
+  if(/^\d{1,2}\.\d{2}$/.test(d)){var p=d.split('.'),m=+p[1],x=new Date(m>6?2026:2027,m-1,+p[0]);if(x.getDay()===6)x.setDate(x.getDate()-2);d=x.getDate()+'.'+String(x.getMonth()+1).padStart(2,'0');document.querySelectorAll('.qd').forEach(function(e){e.textContent=d;});}
   setLang(q.get('lang')==='uk'?'uk':'ru');
 })();
 </script>
